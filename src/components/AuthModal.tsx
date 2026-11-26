@@ -172,7 +172,7 @@ const AuthModal = ({ open, onOpenChange, mode: initialMode = 'login' }: AuthModa
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'google',
       options: {
-        redirectTo: `${window.location.origin}/dashboard`,
+        redirectTo: `${window.location.origin}${import.meta.env.BASE_URL}`,
       },
     });
 
@@ -189,7 +189,7 @@ const AuthModal = ({ open, onOpenChange, mode: initialMode = 'login' }: AuthModa
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'facebook',
       options: {
-        redirectTo: `${window.location.origin}/dashboard`,
+        redirectTo: `${window.location.origin}${import.meta.env.BASE_URL}`,
       },
     });
 
@@ -206,7 +206,7 @@ const AuthModal = ({ open, onOpenChange, mode: initialMode = 'login' }: AuthModa
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'linkedin',
       options: {
-        redirectTo: `${window.location.origin}/dashboard`,
+        redirectTo: `${window.location.origin}${import.meta.env.BASE_URL}`,
       },
     });
 
@@ -223,7 +223,7 @@ const AuthModal = ({ open, onOpenChange, mode: initialMode = 'login' }: AuthModa
     const { error } = await supabase.auth.signInWithOAuth({
       provider: 'github',
       options: {
-        redirectTo: `${window.location.origin}/dashboard`,
+        redirectTo: `${window.location.origin}${import.meta.env.BASE_URL}`,
       },
     });
 

@@ -21,7 +21,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.dashboard': 'Dashboard',
     
     // Hero Section
-    'hero.badge': 'Orientação Profissional com IA',
+    'hero.badge': 'Orientação Profissional',
     'hero.title': 'Sua jornada para o',
     'hero.titleHighlight': ' mercado de trabalho ',
     'hero.titleEnd': 'começa aqui',
